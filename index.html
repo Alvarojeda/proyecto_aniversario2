@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>4 Años Contigo 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="slideshow-container">
+    <div id="slideshow"></div>
+    <div class="controls">
+      <button onclick="prevSlide()">⟨</button>
+      <button onclick="nextSlide()">⟩</button>
+    </div>
+    <div class="caption" id="caption"></div>
+  </div>
+
+  <!-- Música de fondo -->
+  <audio id="bg-music" loop>
+    <source src="assets/music/cancion.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio HTML5.
+  </audio>
+
+  <!-- Botón flotante de música -->
+  <button id="music-btn">🎵</button>
+  <!-- Mensaje romántico -->
+  <div id="music-msg">Presiona para escuchar nuestra canción 💖</div>
+
+  <!-- Script principal -->
+  <script src="script.js"></script>
+</body>
+</html>
+
